@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-30",
+  "run_time": "2026-11-30T21:29:08Z",
+  "sources": [
+    {
+      "name": "yahoo_crude_oil",
+      "symbol": "CL=F",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF"
+    },
+    {
+      "name": "yahoo_copper",
+      "symbol": "HG=F",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/HG%3DF"
+    },
+    {
+      "name": "yahoo_lumber",
+      "symbol": "LBR=F",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/LBR%3DF"
+    },
+    {
+      "name": "yahoo_live_cattle",
+      "symbol": "LE=F",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/LE%3DF"
+    },
+    {
+      "name": "yahoo_diesel",
+      "symbol": "HO=F",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/HO%3DF"
+    },
+    {
+      "name": "yahoo_retail",
+      "symbol": "XRT",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/XRT"
+    },
+    {
+      "name": "yahoo_healthcare",
+      "symbol": "XLV",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/XLV"
+    },
+    {
+      "name": "yahoo_regional_banks",
+      "symbol": "KRE",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/KRE"
+    },
+    {
+      "name": "yahoo_treasury_10y",
+      "symbol": "^TNX",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/%5ETNX"
+    },
+    {
+      "name": "yahoo_gold",
+      "symbol": "GC=F",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/GC%3DF"
+    }
+  ]
+}
