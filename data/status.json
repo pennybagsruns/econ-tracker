@@ -1,0 +1,82 @@
+{
+  "run_time": "2026-11-30T21:29:08Z",
+  "run_date": "2026-11-30",
+  "previous_date": null,
+  "first_run_date": null,
+  "days_with_success": 0,
+  "items": 0,
+  "new_today": [],
+  "gone_today": [],
+  "sources": [
+    {
+      "name": "yahoo_crude_oil",
+      "ok": false,
+      "count": 0,
+      "symbol": "CL=F",
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF"
+    },
+    {
+      "name": "yahoo_copper",
+      "ok": false,
+      "count": 0,
+      "symbol": "HG=F",
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/HG%3DF"
+    },
+    {
+      "name": "yahoo_lumber",
+      "ok": false,
+      "count": 0,
+      "symbol": "LBR=F",
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/LBR%3DF"
+    },
+    {
+      "name": "yahoo_live_cattle",
+      "ok": false,
+      "count": 0,
+      "symbol": "LE=F",
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/LE%3DF"
+    },
+    {
+      "name": "yahoo_diesel",
+      "ok": false,
+      "count": 0,
+      "symbol": "HO=F",
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/HO%3DF"
+    },
+    {
+      "name": "yahoo_retail",
+      "ok": false,
+      "count": 0,
+      "symbol": "XRT",
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/XRT"
+    },
+    {
+      "name": "yahoo_healthcare",
+      "ok": false,
+      "count": 0,
+      "symbol": "XLV",
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/XLV"
+    },
+    {
+      "name": "yahoo_regional_banks",
+      "ok": false,
+      "count": 0,
+      "symbol": "KRE",
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/KRE"
+    },
+    {
+      "name": "yahoo_treasury_10y",
+      "ok": false,
+      "count": 0,
+      "symbol": "^TNX",
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/%5ETNX"
+    },
+    {
+      "name": "yahoo_gold",
+      "ok": false,
+      "count": 0,
+      "symbol": "GC=F",
+      "error": "HTTP 429 from https://query2.finance.yahoo.com/v8/finance/chart/GC%3DF"
+    }
+  ]
+}
