@@ -1,9 +1,9 @@
 # Economy Health Tracker
 
-[![Tests](https://github.com/OWNER/econ-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/OWNER/econ-tracker/actions/workflows/tests.yml)
-[![Daily run](https://github.com/OWNER/econ-tracker/actions/workflows/daily.yml/badge.svg)](https://github.com/OWNER/econ-tracker/actions/workflows/daily.yml)
+[![Tests](https://github.com/pennybagsruns/econ-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/pennybagsruns/econ-tracker/actions/workflows/tests.yml)
+[![Daily run](https://github.com/pennybagsruns/econ-tracker/actions/workflows/daily.yml/badge.svg)](https://github.com/pennybagsruns/econ-tracker/actions/workflows/daily.yml)
 
-**Live site:** https://OWNER.github.io/econ-tracker/
+**Live site:** https://pennybagsruns.github.io/econ-tracker/
 
 The Big Mac Index only updates twice a year. This tool does the same job every day: it follows ten market prices, one for each corner of the US economy, and reads them together as an "on paper" health check. Once a day, with no one touching it, a GitHub Action downloads the latest values, adds them to a history with one row per item per day, opens a GitHub Issue that lists what moved, and publishes everything to a three-page website that installs as an app.
 
