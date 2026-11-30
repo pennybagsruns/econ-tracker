@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trends · Economy Health Tracker</title>
+  <meta name="theme-color" content="#1b1f24">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="index.html">Economy <span>Health</span> Tracker</a>
+    <a class="tab" href="index.html">Today</a>
+    <a class="tab" href="browse.html">Browse</a>
+    <a class="tab active" href="trends.html">Trends</a>
+  </nav>
+
+  <main>
+    <h1>Trends</h1>
+    <p class="lede" id="intro">A report on the history the pipeline has built. Every number below is computed in your browser from
+      <a href="data/history.csv">data/history.csv</a>, so the page changes as the history grows.</p>
+    <div id="notice" class="notice"></div>
+
+    <section class="card">
+      <h2>Every value over time</h2>
+      <div class="controls">
+        <label>Value
+          <select id="metric"></select>
+        </label>
+        <button id="all">All items</button>
+        <button id="none">None</button>
+      </div>
+      <div class="item-picker" id="picker"></div>
+      <div class="chart" id="explorer"></div>
+      <p class="how" id="explorer-how"></p>
+    </section>
+
+    <div id="findings"></div>
+  </main>
+
+  <footer>Data: Yahoo Finance chart endpoint. Updated daily by GitHub Actions. Not investment advice.</footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/trends.js"></script>
+</body>
+</html>
