@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse · Economy Health Tracker</title>
+  <meta name="theme-color" content="#1b1f24">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="index.html">Economy <span>Health</span> Tracker</a>
+    <a class="tab" href="index.html">Today</a>
+    <a class="tab active" href="browse.html">Browse</a>
+    <a class="tab" href="trends.html">Trends</a>
+  </nav>
+
+  <main>
+    <h1>Browse</h1>
+    <p class="lede">The latest values for every item. Filter, search, sort, and star items to keep them on your shortlist (saved in this browser).</p>
+    <div id="notice" class="notice"></div>
+
+    <section class="card">
+      <div class="controls">
+        <label>Search
+          <input type="search" id="search" placeholder="Item name…" autocomplete="off">
+        </label>
+        <label>Sector
+          <select id="f-sector"><option value="">All sectors</option></select>
+        </label>
+        <label>Type
+          <select id="f-type"><option value="">All types</option></select>
+        </label>
+        <label>Direction
+          <select id="f-dir">
+            <option value="">Any</option>
+            <option value="up">Up since previous run</option>
+            <option value="down">Down since previous run</option>
+            <option value="flat">Unchanged</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="sort-col"></select>
+        </label>
+        <label>Order
+          <select id="sort-dir">
+            <option value="desc">High → low</option>
+            <option value="asc">Low → high</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="only-starred"> Shortlist only</label>
+        <button id="reset">Reset</button>
+      </div>
+      <p class="count" id="count"></p>
+      <div class="table-wrap"><table id="table"></table></div>
+    </section>
+  </main>
+
+  <footer>Data: Yahoo Finance chart endpoint. Updated daily by GitHub Actions. Not investment advice.</footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/browse.js"></script>
+</body>
+</html>
