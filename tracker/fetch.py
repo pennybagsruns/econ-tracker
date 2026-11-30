@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 import requests
 
 from .config import CHART_PARAMS, CHART_URLS, DATA_DIR, ITEMS, source_name
-from .parse import ParseError, parse_raw
+from .parse import parse_raw
 
 HEADERS = {
     "User-Agent": (
@@ -28,6 +28,20 @@ def utc_now():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def make_session():
+    """A session that connects like a real Chrome browser when curl_cffi is installed.
+
+    Yahoo answers plain Python requests from cloud servers (such as GitHub's
+    runners) with HTTP 429, but accepts browser-like connections.
+    """
+    try:
+        from curl_cffi import requests as browser_requests
+
+        return browser_requests.Session(impersonate="chrome")
+    except ImportError:
+        return requests.Session()
+
+
 def download(item, session, attempts=3, pause=2.0):
     """Return the raw bytes of a usable response for one item, or raise."""
     last_error = None
@@ -35,14 +49,16 @@ def download(item, session, attempts=3, pause=2.0):
         for url in CHART_URLS:
             full = url.format(symbol=requests.utils.quote(item["symbol"], safe=""))
             try:
-                resp = session.get(full, params=CHART_PARAMS, headers=HEADERS, timeout=30)
+                # A browser-like session sends its own matching headers; plain requests gets ours.
+                headers = HEADERS if isinstance(session, requests.Session) else None
+                resp = session.get(full, params=CHART_PARAMS, headers=headers, timeout=30)
                 if resp.status_code != 200:
                     last_error = f"HTTP {resp.status_code} from {full}"
                     continue
                 raw = resp.content
                 parse_raw(raw, item, "check", source_name(item))  # validate before saving
                 return raw
-            except (requests.RequestException, ParseError) as exc:
+            except Exception as exc:  # network errors from either library, or a bad response
                 last_error = f"{type(exc).__name__}: {exc}"
         if attempt + 1 < attempts:
             time.sleep(pause * (attempt + 1))
@@ -57,7 +73,7 @@ def fetch_all(date=None, data_dir=DATA_DIR, session=None, pause=2.0, between=1.0
     data/logs/<date>.json and returned.
     """
     date = date or utc_today()
-    session = session or requests.Session()
+    session = session or make_session()
     day_dir = data_dir / "raw" / date
     if day_dir.exists():
         shutil.rmtree(day_dir)
