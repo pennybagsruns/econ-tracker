@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Today · Economy Health Tracker</title>
+  <meta name="description" content="Ten daily market indicators that together read the health of the US economy.">
+  <meta name="theme-color" content="#1b1f24">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="index.html">Economy <span>Health</span> Tracker</a>
+    <a class="tab active" href="index.html">Today</a>
+    <a class="tab" href="browse.html">Browse</a>
+    <a class="tab" href="trends.html">Trends</a>
+  </nav>
+
+  <main>
+    <h1>Today</h1>
+    <p class="lede">Ten everyday market prices, one for each corner of the US economy, downloaded automatically once a day.
+      <span id="run-line"></span></p>
+    <div id="notice" class="notice"></div>
+
+    <section class="stats" id="stats"></section>
+
+    <div class="grid two">
+      <section class="card">
+        <h2>Biggest moves since the previous run</h2>
+        <p class="item-sub" id="moves-sub"></p>
+        <div class="table-wrap"><table id="moves"></table></div>
+      </section>
+      <section class="card">
+        <h2>Source status</h2>
+        <p class="item-sub" id="sources-sub"></p>
+        <div class="table-wrap"><table id="sources"></table></div>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>Latest values</h2>
+      <p class="item-sub">Change is the percent change in close since the previous run date in the history.</p>
+      <div class="table-wrap"><table id="latest"></table></div>
+    </section>
+  </main>
+
+  <footer>Data: Yahoo Finance chart endpoint. Updated daily by GitHub Actions. Not investment advice.</footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/today.js"></script>
+</body>
+</html>
