@@ -1,22 +1,11 @@
 {
-  "run_time": "2026-11-30T21:40:52Z",
-  "run_date": "2026-11-30",
-  "previous_date": null,
+  "run_time": "2026-12-01T10:58:08Z",
+  "run_date": "2026-12-01",
+  "previous_date": "2026-11-30",
   "first_run_date": "2026-11-30",
-  "days_with_success": 1,
+  "days_with_success": 2,
   "items": 10,
-  "new_today": [
-    "copper",
-    "crude_oil",
-    "diesel",
-    "gold",
-    "healthcare",
-    "live_cattle",
-    "lumber",
-    "regional_banks",
-    "retail",
-    "treasury_10y"
-  ],
+  "new_today": [],
   "gone_today": [],
   "sources": [
     {
