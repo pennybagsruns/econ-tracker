@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-03",
+  "run_time": "2026-12-03T21:36:49Z",
+  "sources": [
+    {
+      "name": "yahoo_crude_oil",
+      "symbol": "CL=F",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-03/yahoo_crude_oil.json.gz"
+    },
+    {
+      "name": "yahoo_copper",
+      "symbol": "HG=F",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-03/yahoo_copper.json.gz"
+    },
+    {
+      "name": "yahoo_lumber",
+      "symbol": "LBR=F",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-03/yahoo_lumber.json.gz"
+    },
+    {
+      "name": "yahoo_live_cattle",
+      "symbol": "LE=F",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-03/yahoo_live_cattle.json.gz"
+    },
+    {
+      "name": "yahoo_diesel",
+      "symbol": "HO=F",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-03/yahoo_diesel.json.gz"
+    },
+    {
+      "name": "yahoo_retail",
+      "symbol": "XRT",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-03/yahoo_retail.json.gz"
+    },
+    {
+      "name": "yahoo_healthcare",
+      "symbol": "XLV",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-03/yahoo_healthcare.json.gz"
+    },
+    {
+      "name": "yahoo_regional_banks",
+      "symbol": "KRE",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-03/yahoo_regional_banks.json.gz"
+    },
+    {
+      "name": "yahoo_treasury_10y",
+      "symbol": "^TNX",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-03/yahoo_treasury_10y.json.gz"
+    },
+    {
+      "name": "yahoo_gold",
+      "symbol": "GC=F",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-03/yahoo_gold.json.gz"
+    }
+  ]
+}

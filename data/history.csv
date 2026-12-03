@@ -29,3 +29,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-02,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-02,68.96,69.37,68.62,68.88,68.89,4643236
 2026-12-02,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-02,88.52,88.63,87.5,87.87,88.55,1584896
 2026-12-02,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-02,5.048,5.089,5.044,5.066,5.054,
+2026-12-03,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-03,5.6535,5.729,5.6155,5.6865,5.589,36532
+2026-12-03,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-03,87.44,87.54,84.14,84.23,86.99,162686
+2026-12-03,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-03,3.7544,3.7574,3.58,3.5821,3.7633,37530
+2026-12-03,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-03,3687.1001,3803.3999,3662.8999,3763.6001,3679.5,209452
+2026-12-03,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-03,182.94,183.27,181.05,182.52,183.84,10796884
+2026-12-03,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-03,220.05,224.2,222.125,224.1,220.05,24181
+2026-12-03,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-03,531.5,541.5,530.5,533.5,530,336
+2026-12-03,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-03,66.74,67.09,66.01,67.02,68.45,47445496
+2026-12-03,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-03,86.6,87.16,86.17,87.09,88.02,6514459
+2026-12-03,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-03,5.024,5.097,5.02,5.076,5.076,
