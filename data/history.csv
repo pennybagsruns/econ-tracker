@@ -39,3 +39,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-03,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-03,66.74,67.09,66.01,67.02,68.45,47445496
 2026-12-03,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-03,86.6,87.16,86.17,87.09,88.02,6514459
 2026-12-03,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-03,5.024,5.097,5.02,5.076,5.076,
+2026-12-04,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-04,5.686,5.7005,5.4935,5.58,5.618,18118
+2026-12-04,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-04,84.39,84.58,82.47,82.62,84.36,47444
+2026-12-04,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-04,3.5876,3.5927,3.5188,3.5339,3.5901,3014
+2026-12-04,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-04,3759.1001,3778.7,3653.8,3667.6001,3770.8999,69395
+2026-12-04,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-03,182.94,183.27,181.05,182.52,183.84,10808300
+2026-12-04,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-03,220.05,220.95,219,220.8,220.05,12122
+2026-12-04,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-03,531.5,541.5,530.5,533,530,894
+2026-12-04,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-03,66.74,67.09,66.01,67.02,68.45,47815700
+2026-12-04,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-03,86.6,87.16,86.17,87.09,88.02,6516700
+2026-12-04,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-03,5.024,5.097,5.02,5.076,5.076,
