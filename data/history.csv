@@ -69,3 +69,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-06,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-04,67.67,67.93,66.4,66.77,67.02,27704400
 2026-12-06,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-04,87.65,88.23,86.96,87.55,87.09,3056500
 2026-12-06,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-04,5.078,5.078,4.996,5.022,5.076,
+2026-12-07,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-06,5.6535,5.7085,5.5885,5.608,5.578,7634
+2026-12-07,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-06,83.37,84.28,82.85,84.25,83.15,13082
+2026-12-07,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-06,3.47,3.5082,3.4511,3.5047,3.46,1044
+2026-12-07,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-06,3825.6001,3847.8,3779.1001,3800.6001,3783.3,28899
+2026-12-07,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-04,184.87,186.2,184.18,185.38,182.52,10872200
+2026-12-07,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-04,223.925,223.95,220.225,221.175,220.8,27804
+2026-12-07,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-04,535,539.5,533,539.5,533,286
+2026-12-07,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-04,67.67,67.93,66.4,66.77,67.02,27704400
+2026-12-07,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-04,87.65,88.23,86.96,87.55,87.09,3056500
+2026-12-07,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-04,5.078,5.078,4.996,5.022,5.076,
