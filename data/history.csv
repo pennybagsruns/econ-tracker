@@ -79,3 +79,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-07,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-04,67.67,67.93,66.4,66.77,67.02,27704400
 2026-12-07,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-04,87.65,88.23,86.96,87.55,87.09,3056500
 2026-12-07,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-04,5.078,5.078,4.996,5.022,5.076,
+2026-12-08,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-08,5.6535,5.661,5.5595,5.622,5.469,7654
+2026-12-08,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-08,83.37,81.55,80.8,81.45,81.59,17406
+2026-12-08,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-08,3.47,3.3668,3.3397,3.3606,3.3659,1590
+2026-12-08,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-08,3825.6001,3820.8999,3786.6001,3806.1001,3784.8,26114
+2026-12-08,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-07,186.4,186.54,184.57,185.34,185.38,11418100
+2026-12-08,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-07,218.55,220.325,218.1,219.175,218.55,11925
+2026-12-08,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-07,540,548,540,546,539.5,286
+2026-12-08,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-07,66.97,67.37,65.56,65.72,66.77,18061600
+2026-12-08,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-07,87.59,87.96,86.32,86.58,87.55,2946700
+2026-12-08,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-07,5.004,5.028,4.996,5.004,5.022,
