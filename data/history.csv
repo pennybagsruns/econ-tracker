@@ -89,3 +89,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-08,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-07,66.97,67.37,65.56,65.72,66.77,18061600
 2026-12-08,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-07,87.59,87.96,86.32,86.58,87.55,2946700
 2026-12-08,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-07,5.004,5.028,4.996,5.004,5.022,
+2026-12-09,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-09,5.581,5.626,5.5405,5.603,5.5025,5500
+2026-12-09,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-09,82.27,82.62,81.9,82.08,82.29,11281
+2026-12-09,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-09,3.404,3.4103,3.3812,3.3889,3.4046,977
+2026-12-09,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-09,3784.1001,3809.3,3760.5,3778.1001,3797.1001,33982
+2026-12-09,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-08,185.13,186.08,184.7,185.1,185.34,10122200
+2026-12-09,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-08,219.075,220.525,216.175,217.325,219.175,5916
+2026-12-09,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-08,545.5,551.5,544.5,546,546,501
+2026-12-09,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-08,65.92,66.04,64.82,65.63,65.72,36338400
+2026-12-09,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-08,86.4,86.81,85.91,86.07,86.58,3925400
+2026-12-09,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-08,5.004,5.012,4.967,5.004,5.004,
