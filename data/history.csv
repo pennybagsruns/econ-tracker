@@ -109,3 +109,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-10,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-09,65.67,66.15,64.26,65.15,65.63,34958400
 2026-12-10,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-09,86.3,87.05,85.55,87.03,86.07,3910100
 2026-12-10,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-09,4.975,5,4.929,4.937,5.004,
+2026-12-11,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-11,5.5055,5.5445,5.453,5.5405,5.475,14668
+2026-12-11,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-11,81.37,81.39,76.95,77.6,81.91,73835
+2026-12-11,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-11,3.3309,3.3309,3.2444,3.2986,3.3501,7404
+2026-12-11,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-11,3704.8999,3758.1001,3662.3,3752,3745.8,57455
+2026-12-11,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-10,182.28,183.35,179.43,179.64,183.81,9508900
+2026-12-11,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-10,217,218.2,215.15,218,217.175,1946
+2026-12-11,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-10,549.5,553,546,551.5,550.5,661
+2026-12-11,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-10,64.61,65.04,63.66,63.75,65.15,23966900
+2026-12-11,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-10,86.28,86.52,84.99,85.13,87.03,6094000
+2026-12-11,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-10,4.959,4.992,4.909,4.929,4.937,
