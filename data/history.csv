@@ -139,3 +139,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-13,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-11,63.44,63.61,62.51,62.54,63.75,35965800
 2026-12-13,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-11,85.48,87.23,85.31,86.15,85.13,5555700
 2026-12-13,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-11,4.905,4.909,4.853,4.883,4.929,
+2026-12-14,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-14,5.488,5.5165,5.3785,5.39,5.389,11131
+2026-12-14,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-14,76.81,78.27,76.78,78.26,77.2,29577
+2026-12-14,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-14,3.2103,3.2581,3.2056,3.2357,3.2193,4634
+2026-12-14,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-14,3756.3,3770.5,3708.6001,3712.6001,3743.7,34758
+2026-12-14,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-11,179.8,181.64,179.4,179.46,179.64,10314300
+2026-12-14,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-11,218.1,218.6,214.975,216.275,218,4396
+2026-12-14,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-11,551.5,554,548,553.5,551.5,488
+2026-12-14,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-11,63.44,63.61,62.51,62.54,63.75,35965800
+2026-12-14,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-11,85.48,87.23,85.31,86.15,85.13,5555700
+2026-12-14,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-11,4.905,4.909,4.853,4.883,4.929,
