@@ -149,3 +149,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-14,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-11,63.44,63.61,62.51,62.54,63.75,35965800
 2026-12-14,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-11,85.48,87.23,85.31,86.15,85.13,5555700
 2026-12-14,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-11,4.905,4.909,4.853,4.883,4.929,
+2026-12-15,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-15,5.2965,5.424,5.2455,5.3095,5.235,34874
+2026-12-15,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-15,77.4,78.05,76.08,76.18,77.52,94413
+2026-12-15,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-15,3.1553,3.1729,3.1122,3.1187,3.1581,15557
+2026-12-15,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-15,3686.1001,3734.5,3673.3,3723.2,3689.6001,69986
+2026-12-15,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-15,179.09,179.14,176.2636,176.2801,178.4,5109277
+2026-12-15,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-15,217.225,217.625,216.225,217.175,217,564
+2026-12-15,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-15,552,554,550.5,552,553.5,217
+2026-12-15,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-15,61.485,61.74,60.87,60.94,61.55,10463299
+2026-12-15,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-15,85.79,86.1099,84.265,84.28,85.56,715018
+2026-12-15,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-15,4.869,4.879,4.847,4.865,4.859,
