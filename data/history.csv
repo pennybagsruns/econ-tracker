@@ -169,3 +169,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-16,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-14,63.01,63.36,61.51,61.55,62.54,24230000
 2026-12-16,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-14,86.88,87.12,85.27,85.56,86.15,3478500
 2026-12-16,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-14,4.881,4.903,4.843,4.859,4.883,
+2026-12-17,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-16,5.334,5.4305,5.3315,5.4155,5.2225,4918
+2026-12-17,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-16,78.69,79.45,78.59,79.41,78.34,2555
+2026-12-17,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-16,3.2481,3.2815,3.2441,3.2812,3.2417,986
+2026-12-17,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-16,3675.7,3703.8999,3671,3699.8999,3638.8,13248
+2026-12-17,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-16,174.07,177.51,173.55,176.34,175.89,13838700
+2026-12-17,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-16,216.375,220.825,218.225,218.225,216.675,20428
+2026-12-17,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-16,555.5,556,552,554.5,554,387
+2026-12-17,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-16,60.33,60.73,59.88,60.54,60.24,48914500
+2026-12-17,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-16,82.87,84.12,82.43,83.76,83.14,4740600
+2026-12-17,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-16,4.871,4.911,4.847,4.895,4.839,
