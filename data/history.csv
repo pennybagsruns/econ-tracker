@@ -179,3 +179,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-17,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-16,60.33,60.73,59.88,60.54,60.24,48914500
 2026-12-17,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-16,82.87,84.12,82.43,83.76,83.14,4740600
 2026-12-17,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-16,4.871,4.911,4.847,4.895,4.839,
+2026-12-18,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-17,5.334,5.4925,5.4645,5.478,5.2225,1082
+2026-12-18,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-17,78.69,80.67,80.31,80.36,78.34,4082
+2026-12-18,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-17,3.2481,3.3569,3.3382,3.339,3.2417,231
+2026-12-18,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-17,3675.7,3725,3704.3999,3722.8,3638.8,7646
+2026-12-18,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-16,174.07,177.51,173.55,176.34,175.89,13838700
+2026-12-18,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-17,215.15,219.525,217.6,219.3,215.275,22259
+2026-12-18,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-17,552,552,533,535,555.5,1396
+2026-12-18,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-16,60.33,60.73,59.88,60.54,60.24,48914500
+2026-12-18,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-16,82.87,84.12,82.43,83.76,83.14,4740600
+2026-12-18,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-17,4.951,4.983,4.939,4.971,4.895,
