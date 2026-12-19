@@ -189,3 +189,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-18,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-16,60.33,60.73,59.88,60.54,60.24,48914500
 2026-12-18,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-16,82.87,84.12,82.43,83.76,83.14,4740600
 2026-12-18,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-17,4.951,4.983,4.939,4.971,4.895,
+2026-12-19,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-18,5.483,5.5085,5.4265,5.4665,5.4115,28346
+2026-12-19,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-18,80.65,81.53,79.85,81.05,81.51,162714
+2026-12-19,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-18,3.3569,3.3664,3.3002,3.3539,3.3443,39198
+2026-12-19,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-18,3717.5,3731.8,3644.2,3675.1001,3734.6001,102032
+2026-12-19,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-17,176.82,177.95,175.98,177.8,176.34,11362100
+2026-12-19,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-18,216.9,218.625,216.25,221.45,215.95,26594
+2026-12-19,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-18,534,534.5,523,523,534,1006
+2026-12-19,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-17,60.99,61.76,60.87,61.33,60.54,30250600
+2026-12-19,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-17,83.69,84.96,83.6,84.84,83.76,3168800
+2026-12-19,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-18,4.979,4.993,4.975,4.979,4.971,
