@@ -199,3 +199,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-19,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-17,60.99,61.76,60.87,61.33,60.54,30250600
 2026-12-19,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-17,83.69,84.96,83.6,84.84,83.76,3168800
 2026-12-19,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-18,4.979,4.993,4.975,4.979,4.971,
+2026-12-20,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-18,5.3785,5.4,5.374,5.383,5.4115,681
+2026-12-20,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-18,81.15,82.15,80.36,81.25,81.51,78113
+2026-12-20,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-18,3.3561,3.3623,3.2964,3.3316,3.3443,34362
+2026-12-20,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-18,3717.5,3731.8,3644.2,3677.8999,3734.6001,114616
+2026-12-20,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-18,178.21,179.33,175.96,178.04,177.8,14543000
+2026-12-20,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-18,216.9,218.95,216.25,217.95,215.95,1389
+2026-12-20,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-18,534,534.5,523,524,534,1400
+2026-12-20,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-18,61.25,62,61.16,61.19,61.33,20999200
+2026-12-20,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-18,84.99,86.76,84.72,85.98,84.84,3684000
+2026-12-20,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-18,4.979,4.993,4.975,4.979,4.971,
