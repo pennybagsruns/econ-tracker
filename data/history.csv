@@ -219,3 +219,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-21,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-18,61.25,62,61.16,61.19,61.33,20999200
 2026-12-21,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-18,84.99,86.76,84.72,85.98,84.84,3684000
 2026-12-21,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-18,4.979,4.993,4.975,4.979,4.971,
+2026-12-22,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-21,5.4965,5.511,5.4775,5.493,5.416,2061
+2026-12-22,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-21,81.79,81.87,81.25,81.48,81.94,5651
+2026-12-22,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-21,3.37,3.3778,3.3508,3.3686,3.3242,1011
+2026-12-22,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-21,3635.6001,3646.3999,3620.5,3633.1001,3635.8999,13455
+2026-12-22,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-21,177.06,178.4,176.22,178.06,178.04,9250600
+2026-12-22,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-21,220.45,225.15,221.65,224.925,217.95,25224
+2026-12-22,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-21,523,533.5,523,530,524,1311
+2026-12-22,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-21,60.8,60.97,60.03,60.7,61.19,19399300
+2026-12-22,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-21,85.67,85.67,84.32,84.45,85.98,4330100
+2026-12-22,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-21,5.007,5.032,5.001,5.01,4.979,
