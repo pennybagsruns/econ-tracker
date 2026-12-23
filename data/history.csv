@@ -229,3 +229,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-22,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-21,60.8,60.97,60.03,60.7,61.19,19399300
 2026-12-22,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-21,85.67,85.67,84.32,84.45,85.98,4330100
 2026-12-22,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-21,5.007,5.032,5.001,5.01,4.979,
+2026-12-23,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-22,5.4835,5.495,5.4675,5.484,5.3885,2222
+2026-12-23,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-22,84.38,84.49,83.99,84.01,84.34,5793
+2026-12-23,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-22,3.4316,3.4316,3.41,3.4124,3.4213,308
+2026-12-23,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-22,3616.1001,3626.5,3607.8999,3620,3607.3,7729
+2026-12-23,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-21,177.06,178.4,176.22,178.06,178.04,9250600
+2026-12-23,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-22,220.65,225.725,223.7,224.125,220.875,20530
+2026-12-23,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-22,532.5,539.5,531.5,535,529,1441
+2026-12-23,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-21,60.8,60.97,60.03,60.7,61.19,19399300
+2026-12-23,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-21,85.67,85.67,84.32,84.45,85.98,4330100
+2026-12-23,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-22,5.022,5.028,5.003,5.011,5.01,
