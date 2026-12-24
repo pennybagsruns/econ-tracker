@@ -239,3 +239,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-23,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-21,60.8,60.97,60.03,60.7,61.19,19399300
 2026-12-23,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-21,85.67,85.67,84.32,84.45,85.98,4330100
 2026-12-23,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-22,5.022,5.028,5.003,5.011,5.01,
+2026-12-24,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-23,5.5005,5.508,5.473,5.4955,5.411,3036
+2026-12-24,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-23,81.18,81.42,81.05,81.3,81.29,4186
+2026-12-24,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-23,3.3053,3.3186,3.2953,3.3118,3.2865,522
+2026-12-24,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-23,3641.6001,3644.3,3621.3999,3638.1001,3618.6001,9555
+2026-12-24,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-23,179.52,180.11,178.89,179.76,178.54,6808000
+2026-12-24,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-23,220.275,224.7,223.375,224.525,220.25,15922
+2026-12-24,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-23,542,539,526.5,526.5,535,654
+2026-12-24,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-23,60.8,61.03,60.56,61.01,60.61,9046000
+2026-12-24,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-23,84.72,85.03,84.41,84.82,84.48,4634600
+2026-12-24,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-23,5.022,5.042,5.011,5.028,5.011,
