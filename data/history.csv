@@ -279,3 +279,13 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-27,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-24,61.15,61.6,60.92,61.54,61.01,5633200
 2026-12-27,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-24,85.15,85.4,84.81,84.88,84.82,1366500
 2026-12-27,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-24,5.028,5.036,5.018,5.028,5.028,
+2026-12-28,copper,Copper,yahoo_copper,HG=F,Manufacturing,FUTURE,USD per pound,USD,1,2026-12-27,5.58,5.5855,5.479,5.479,5.455,8759
+2026-12-28,crude_oil,Crude Oil (WTI),yahoo_crude_oil,CL=F,Energy,FUTURE,USD per barrel,USD,1,2026-12-27,80.93,80.93,79.89,80.64,80.93,9293
+2026-12-28,diesel,Diesel (NY Harbor ULSD),yahoo_diesel,HO=F,Transportation & Freight,FUTURE,USD per gallon,USD,-1,2026-12-27,3.1764,3.1764,3.136,3.1573,3.16,2289
+2026-12-28,gold,Gold,yahoo_gold,GC=F,Safe Haven (Fear),FUTURE,USD per troy ounce,USD,-1,2026-12-27,3659.7,3659.8999,3620.5,3625.5,3646.7,12588
+2026-12-28,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-24,180.5,181.5,180.09,181.48,179.76,3405900
+2026-12-28,live_cattle,Live Cattle,yahoo_live_cattle,LE=F,Food & Agriculture,FUTURE,US cents per pound,USX,1,2026-12-24,224.55,227.475,224.55,226.7,219.5,18589
+2026-12-28,lumber,Lumber,yahoo_lumber,LBR=F,Housing,FUTURE,"USD per 1,000 board feet",USD,1,2026-12-24,533.5,535.5,525.5,525.5,527.5,356
+2026-12-28,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-24,61.15,61.6,60.92,61.54,61.01,5633200
+2026-12-28,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-24,85.15,85.4,84.81,84.88,84.82,1366500
+2026-12-28,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-24,5.028,5.036,5.018,5.028,5.028,
