@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-31",
+  "run_time": "2026-12-31T02:51:02Z",
+  "sources": [
+    {
+      "name": "yahoo_crude_oil",
+      "symbol": "CL=F",
+      "ok": false,
+      "count": 0,
+      "error": "ParseError: no bar with a close"
+    },
+    {
+      "name": "yahoo_copper",
+      "symbol": "HG=F",
+      "ok": false,
+      "count": 0,
+      "error": "ParseError: no bar with a close"
+    },
+    {
+      "name": "yahoo_lumber",
+      "symbol": "LBR=F",
+      "ok": false,
+      "count": 0,
+      "error": "ParseError: no bar with a close"
+    },
+    {
+      "name": "yahoo_live_cattle",
+      "symbol": "LE=F",
+      "ok": false,
+      "count": 0,
+      "error": "ParseError: no bar with a close"
+    },
+    {
+      "name": "yahoo_diesel",
+      "symbol": "HO=F",
+      "ok": false,
+      "count": 0,
+      "error": "ParseError: no bar with a close"
+    },
+    {
+      "name": "yahoo_retail",
+      "symbol": "XRT",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-31/yahoo_retail.json.gz"
+    },
+    {
+      "name": "yahoo_healthcare",
+      "symbol": "XLV",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-31/yahoo_healthcare.json.gz"
+    },
+    {
+      "name": "yahoo_regional_banks",
+      "symbol": "KRE",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-31/yahoo_regional_banks.json.gz"
+    },
+    {
+      "name": "yahoo_treasury_10y",
+      "symbol": "^TNX",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "file": "data/raw/2026-12-31/yahoo_treasury_10y.json.gz"
+    },
+    {
+      "name": "yahoo_gold",
+      "symbol": "GC=F",
+      "ok": false,
+      "count": 0,
+      "error": "ParseError: no bar with a close"
+    }
+  ]
+}

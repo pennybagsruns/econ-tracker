@@ -309,3 +309,7 @@ date,item_id,item,source,symbol,sector,asset_type,unit,currency,health_sign,mark
 2026-12-30,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-29,61.64,61.7,61.03,61.18,61.48,9417000
 2026-12-30,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-29,84.95,85.16,84.41,84.99,85.07,3369000
 2026-12-30,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-29,5.064,5.076,5.054,5.064,5.036,
+2026-12-31,healthcare,Healthcare Stocks (XLV),yahoo_healthcare,XLV,Healthcare,ETF,USD per share,USD,1,2026-12-30,181.68,182.99,180.44,180.7,181.71,7164700
+2026-12-31,regional_banks,Regional Banks (KRE),yahoo_regional_banks,KRE,Banking & Credit,ETF,USD per share,USD,1,2026-12-30,61.25,61.31,60.01,60.1,61.18,15505100
+2026-12-31,retail,Retail Stocks (XRT),yahoo_retail,XRT,Consumer Spending,ETF,USD per share,USD,1,2026-12-30,84.96,85.03,83.24,83.32,84.99,4167500
+2026-12-31,treasury_10y,10-Year Treasury Yield,yahoo_treasury_10y,^TNX,Interest Rates,INDEX,percent,USD,-1,2026-12-30,5.085,5.093,5.048,5.056,5.064,

@@ -1,47 +1,54 @@
 {
-  "run_time": "2026-12-30T02:46:35Z",
-  "run_date": "2026-12-30",
-  "previous_date": "2026-12-29",
+  "run_time": "2026-12-31T02:51:02Z",
+  "run_date": "2026-12-31",
+  "previous_date": "2026-12-30",
   "first_run_date": "2026-11-30",
-  "days_with_success": 31,
-  "items": 10,
+  "days_with_success": 32,
+  "items": 4,
   "new_today": [],
-  "gone_today": [],
+  "gone_today": [
+    "copper",
+    "crude_oil",
+    "diesel",
+    "gold",
+    "live_cattle",
+    "lumber"
+  ],
   "sources": [
     {
       "name": "yahoo_crude_oil",
-      "ok": true,
-      "count": 1,
+      "ok": false,
+      "count": 0,
       "symbol": "CL=F",
-      "error": null
+      "error": "ParseError: no bar with a close"
     },
     {
       "name": "yahoo_copper",
-      "ok": true,
-      "count": 1,
+      "ok": false,
+      "count": 0,
       "symbol": "HG=F",
-      "error": null
+      "error": "ParseError: no bar with a close"
     },
     {
       "name": "yahoo_lumber",
-      "ok": true,
-      "count": 1,
+      "ok": false,
+      "count": 0,
       "symbol": "LBR=F",
-      "error": null
+      "error": "ParseError: no bar with a close"
     },
     {
       "name": "yahoo_live_cattle",
-      "ok": true,
-      "count": 1,
+      "ok": false,
+      "count": 0,
       "symbol": "LE=F",
-      "error": null
+      "error": "ParseError: no bar with a close"
     },
     {
       "name": "yahoo_diesel",
-      "ok": true,
-      "count": 1,
+      "ok": false,
+      "count": 0,
       "symbol": "HO=F",
-      "error": null
+      "error": "ParseError: no bar with a close"
     },
     {
       "name": "yahoo_retail",
@@ -73,10 +80,10 @@
     },
     {
       "name": "yahoo_gold",
-      "ok": true,
-      "count": 1,
+      "ok": false,
+      "count": 0,
       "symbol": "GC=F",
-      "error": null
+      "error": "ParseError: no bar with a close"
     }
   ]
 }
